@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+.clouddeploy_project
+
+.env
+
+venv/
+
+*.log
